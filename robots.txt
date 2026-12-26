@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://usa-preparedhero.onrender.com/sitemap.xml
